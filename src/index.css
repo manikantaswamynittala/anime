@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  font-size: 18px;
+}
+
+/* Comic Pop-Art Sunburst & Halftone Patterns matching OTAKU Hero */
+.comic-sunburst {
+  background: repeating-conic-gradient(
+    from 0deg at 50% 52%,
+    #f9bd1d 0deg 4.5deg,
+    #e5591b 4.5deg 9deg
+  );
+}
+
+.halftone-blue {
+  background-color: #6c9bd2;
+  background-image: radial-gradient(#141414 2.6px, transparent 2.6px);
+  background-size: 12px 12px;
+}
+
+.halftone-cyan {
+  background-color: #7cc6e8;
+  background-image: radial-gradient(#141414 2px, transparent 2px);
+  background-size: 9px 9px;
+}
+
+.comic-text-outline {
+  text-shadow:
+    -2.5px -2.5px 0 #141414,
+     2.5px -2.5px 0 #141414,
+    -2.5px  2.5px 0 #141414,
+     2.5px  2.5px 0 #141414,
+     4px    4px   0 #141414;
+}
